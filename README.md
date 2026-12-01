@@ -12,13 +12,21 @@
 -  Interested in collaborating on technology projects.
 
 ## Technical Skills
+
 - Programming: Python, SQL
 - Tools: Streamlit
 - Concepts: Data Science, Data Analysis, Machine Learning
 
-## Projects
-- Smart Resume Screening System for Automated Candidate Selection (In Progress)
-- Credit Card Fraud Detection Using Machine Learning
+## Featured Projects
+1. Smart Resume Screening System
+AI-powered academic group project focused on resume parsing, skill extraction and automated candidate evaluation.
+Tech: Python | Streamlit | NLP
+Status: In Progress
+
+2. Credit Card Fraud Detection
+Machine Learning project focused on identifying fraudulent financial transactions.
+Tech: Python|Pandas|NumPy|Scikit-learn
+Status: In Progress
 
 ## Connect With Me
 - LinkedIn:(www.linkedin.com/in/kodunoori-sreeja-599256419)
