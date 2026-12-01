@@ -21,7 +21,7 @@
 - Credit Card Fraud Detection Using Machine Learning
 
 ## Connect With Me
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/kodunoori-sreeja-599256419)
+- LinkedIn:(www.linkedin.com/in/kodunoori-sreeja-599256419)
 
 
 
