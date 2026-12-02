@@ -21,11 +21,13 @@
 1. Smart Resume Screening System
 AI-powered academic group project focused on resume parsing, skill extraction and automated candidate evaluation.
 Tech: Python | Streamlit | NLP
+
 Status: In Progress
 
-2. Credit Card Fraud Detection
+3. Credit Card Fraud Detection
 Machine Learning project focused on identifying fraudulent financial transactions.
 Tech: Python|Pandas|NumPy|Scikit-learn
+
 Status: In Progress
 
 ## Connect With Me
@@ -33,17 +35,3 @@ Status: In Progress
 
 
 
-<!--
-**sreeja-kodunoori/sreeja-kodunoori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
